@@ -1,0 +1,6 @@
+error code: 524
+
+  "name": "LTC.main",
+  "height": 3220998,
+  "hash": "eeca9b904c39f19448a33b79b250bd2b2022b9426cfb195e1fd93c014de68632",
+85e284512f230c4e0fa5b8ebff75f4100de7a5972ec35a301742a27aeba06e31 4165378
