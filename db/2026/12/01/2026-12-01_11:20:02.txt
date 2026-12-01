@@ -1,0 +1,9 @@
+error code: 524
+
+  "name": "LTC.main",
+  "height": 3222580,
+  "hash": "9659d8a5b4c192c531aa53f3c58d385a9d6b16c39d5b0209c67b9c71d2ebc3e4",
+  "name": "ETH.main",
+  "height": 26534933,
+  "hash": "5f19415c5f4819a671805425c5d7d336723fad516e0ef0fb9307344c34132339",
+7b1466f9f8747808d2b6db81e112693b9d2dd2a6fffcfc05632c8319e029ec0a 4169242
