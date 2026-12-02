@@ -1,0 +1,9 @@
+error code: 522
+
+  "name": "LTC.main",
+  "height": 3223379,
+  "hash": "451cda2e1c3604e9b2e060eaf5a5eba3fc48bc7236e04ee07dc7b0122c7e3831",
+  "name": "ETH.main",
+  "height": 26545790,
+  "hash": "157f9218907a674029fa2a72be1364b212f064990911227fc6cfc8b2ddc76dee",
+40894958645283493c5e6b0ac0243a2b9983861a8caf7ac6c94d14b709a7fba2 4171422
