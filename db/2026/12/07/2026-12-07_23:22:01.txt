@@ -1,0 +1,9 @@
+error code: 502
+
+  "name": "LTC.main",
+  "height": 3226097,
+  "hash": "3b48998b2ddc002af1bf9f14679b6dfb1cb2aa38ec9cb36a0bb19003d049b59a",
+  "name": "ETH.main",
+  "height": 26581605,
+  "hash": "0427aa6961ce8d39e2ed5c124e86635bec99a6a386db1e44c60ff13487b30030",
+dd60416def3dfc6fbc1f1ea790fbc53fc250824fc367781ee54ddf476c81322a 4178603
